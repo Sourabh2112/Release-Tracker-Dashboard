@@ -1,0 +1,9 @@
+{
+  "name": "release-tracker-dashboard",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "backend": "cd backend && mvn -Dmaven.repo.local=.m2/repository spring-boot:run"
+  }
+}
